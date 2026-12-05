@@ -35,3 +35,10 @@ I design and build production web applications for companies across education, t
 - Ship small, working increments and get feedback early
 - Keep interfaces simple and fast, and sweat the details that make them feel polished
 - Write code the next developer can pick up without a guided tour
+
+### Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-wesley--collins--ochieng-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wesley-collins-ochieng/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_my_work-111111?style=flat-square&logo=framer&logoColor=white)](https://lovely-stage-606827.framer.app/)
+[![Behance](https://img.shields.io/badge/Behance-wesfee-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/wesfee)
+[![Email](https://img.shields.io/badge/Email-wesree32%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wesree32@gmail.com)
