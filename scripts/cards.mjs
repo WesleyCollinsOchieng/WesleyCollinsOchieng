@@ -45,7 +45,7 @@ function stats(u) {
   for (const d of days) byDow[new Date(d.date + 'T00:00:00Z').getUTCDay()] += d.contributionCount;
   const dow = ['Sundays', 'Mondays', 'Tuesdays', 'Wednesdays', 'Thursdays', 'Fridays', 'Saturdays'][byDow.indexOf(Math.max(...byDow))];
   const activeDays = days.filter(d => d.contributionCount).length;
-  const months = cal.weeks.map(w => w.contributionDays[0].date.slice(0, 7));
+  const months = cal.weeks.map(w => w.contributionDays[0].date);
   return { total: cal.totalContributions, weeks, months, longest, current, dow, activeDays, repos: u.repositories.totalCount };
 }
 
@@ -91,10 +91,12 @@ function activity(s) {
   }).join('');
   const labels = [];
   let last = '';
-  s.months.forEach((m, i) => {
+  s.months.forEach((d, i) => {
+    const m = d.slice(0, 7);
     if (m === last) return;
     last = m;
-    if (i > n - 3) return;
+    // Skip a part-month at the very start and the last few weeks, so labels never collide.
+    if ((i === 0 && +d.slice(8, 10) > 7) || i > n - 3) return;
     const name = new Date(m + '-01T00:00:00Z').toLocaleString('en', { month: 'short', timeZone: 'UTC' });
     labels.push(`<text x="${(x0 + i * (bw + gap)).toFixed(1)}" y="${y0 + ch + 22}" font-family="${FONT}" font-size="11" fill="${DIM}">${name}</text>`);
   });
