@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170" role="img" aria-label="Wesley Collins Ochieng, full-stack engineer and designer">
+<defs>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0b0d12" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".35"/><stop offset="1" stop-color="#0b0d12" stop-opacity="0"/></linearGradient>
+  <clipPath id="r"><rect width="880" height="170" rx="18"/></clipPath>
+</defs>
+<style>
+  .in{opacity:0;animation:in 1.2s ease-out forwards}.d2{animation-delay:.25s}.d3{animation-delay:.5s}
+  @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .glow{animation:glow 6s ease-in-out infinite;transform-origin:118px 85px}
+  @keyframes glow{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+  @media (prefers-reduced-motion: reduce){.in,.glow{animation:none;opacity:1}}
+</style>
+<g clip-path="url(#r)">
+  <rect width="880" height="170" fill="#0b0d12"/>
+  <circle class="glow" cx="118" cy="85" r="120" fill="url(#halo)"/>
+  <rect x="0" y="169" width="880" height="1" fill="url(#fade)"/>
+  <g class="in">
+    <circle cx="118" cy="85" r="34" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="2"/>
+    <text x="118" y="96" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="300" fill="#f2f3f5">W</text>
+  </g>
+  <text class="in d2" x="190" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="300" fill="#f2f3f5">Wesley Collins Ochieng</text>
+  <text class="in d3" x="191" y="112" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#8b919c">Full-stack engineer and designer  ·  Kenya</text>
+</g>
+</svg>
